@@ -254,3 +254,38 @@ footer{
         font-size:1rem;
     }
 }
+
+/* Mobile Menu */
+
+.menu-toggle{
+    display:none;
+    font-size:2rem;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+
+    nav{
+        grid-template-columns:1fr auto;
+        align-items:center;
+    }
+
+    .menu-toggle{
+        display:block;
+        color:white;
+    }
+
+    .nav-links{
+        display:none;
+        width:100%;
+        grid-column:1 / -1;
+        margin-top:15px;
+    }
+
+    .nav-links.active{
+        display:grid;
+        grid-template-columns:1fr;
+        gap:10px;
+        text-align:center;
+    }
+}
